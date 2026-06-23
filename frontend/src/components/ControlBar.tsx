@@ -35,7 +35,7 @@ export default function ControlBar(props: ControlBarProps) {
       
       {/* Device Selection Popover */}
       {showSettings && (
-        <div className="pointer-events-auto flex w-[92%] max-w-sm flex-col gap-3 rounded-2xl border border-white/10 bg-[#1e1e1e]/90 p-4 shadow-[0_10px_30px_rgba(0,0,0,0.5)] backdrop-blur-2xl md:w-[350px]">
+        <div className="pointer-events-auto flex w-[92%] max-w-sm flex-col gap-3 rounded-2xl border border-white/10 bg-[#1e1e1e]/90 p-4 shadow-[0_10px_30px_rgba(0,0,0,0.5)] backdrop-blur-2xl md:w-87.5">
           <h3 className="text-sm font-semibold text-gray-300">Device Settings</h3>
           
           <label className="flex flex-col gap-1 text-xs text-gray-400">

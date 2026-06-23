@@ -31,7 +31,7 @@
     "noErrorTruncation": true,
     "exactOptionalPropertyTypes": true,
 
-    "types": ["node"]
+    "types": ["node", "express", "ws"]
   },
   "ts-node": {
     "files": true

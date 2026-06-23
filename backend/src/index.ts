@@ -1,6 +1,21 @@
 import { WebSocketServer } from 'ws';
-import WebSocket from 'ws';
 import { roomManager } from './roomManager';
+import express, { Request, Response } from 'express';
+import path from 'path';
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+const NODE_ENV = process.env.NODE_ENV || 'development';
+const frontendDistPath = path.resolve(__dirname, '..', '..', 'frontend', 'dist');
+
+app.use(express.static(frontendDistPath));
+
+app.get(/.*/, (_req: Request, res: Response) => {
+  res.sendFile(path.resolve(frontendDistPath, 'index.html'));
+});
+app.listen(PORT, () => {
+  console.log(`API Gateway is running in ${NODE_ENV} environment at http://localhost:${PORT}`);
+});
 
 const wss = new WebSocketServer({ port: 8080 });
 
